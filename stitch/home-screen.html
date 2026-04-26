@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sim-ya Korean Restaurant | Authentic Korean Flavours in Auckland</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Noto+Serif:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#c8c6c5",
+                        "on-primary": "#313030",
+                        "tertiary": "#d3c5aa",
+                        "surface": "#121414",
+                        "tertiary-fixed": "#f0e1c5",
+                        "inverse-on-surface": "#2f3131",
+                        "surface-container": "#1e2020",
+                        "tertiary-fixed-dim": "#d3c5aa",
+                        "primary-fixed": "#e5e2e1",
+                        "on-secondary-fixed": "#410000",
+                        "on-tertiary-fixed-variant": "#4f4631",
+                        "secondary-container": "#920703",
+                        "on-tertiary-container": "#8d816a",
+                        "on-secondary": "#690000",
+                        "on-secondary-fixed-variant": "#920703",
+                        "secondary-fixed-dim": "#ffb4a8",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#c8c6c5",
+                        "on-tertiary-fixed": "#221b0a",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-container-high": "#282a2b",
+                        "outline-variant": "#444748",
+                        "secondary": "#ffb4a8",
+                        "surface-bright": "#37393a",
+                        "error": "#ffb4ab",
+                        "on-primary-container": "#848282",
+                        "on-secondary-container": "#ff9a8a",
+                        "on-primary-fixed-variant": "#474746",
+                        "secondary-fixed": "#ffdad4",
+                        "surface-container-low": "#1a1c1c",
+                        "on-tertiary": "#382f1d",
+                        "surface-variant": "#333535",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-error": "#690005",
+                        "outline": "#8e9192",
+                        "primary-container": "#1a1a1a",
+                        "tertiary-container": "#201908",
+                        "surface-container-lowest": "#0c0f0f",
+                        "on-surface": "#e2e2e2",
+                        "on-background": "#e2e2e2",
+                        "surface-dim": "#121414",
+                        "inverse-surface": "#e2e2e2",
+                        "background": "#121414",
+                        "on-surface-variant": "#c4c7c7",
+                        "inverse-primary": "#5f5e5e",
+                        "error-container": "#93000a",
+                        "surface-container-highest": "#333535"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "margin-desktop": "80px",
+                        "container-max": "1280px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "h1": ["Noto Serif"],
+                        "h3": ["Noto Serif"],
+                        "h2": ["Noto Serif"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-caps": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "h1": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["32px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "500"}],
+                        "h2": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        html { scroll-behavior: smooth; }
+        .glass-overlay { background: rgba(18, 20, 20, 0.6); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .ambient-shadow { box-shadow: 0 20px 40px rgba(139, 0, 0, 0.15); }
+        .glass-border { border: 1px solid rgba(211, 197, 170, 0.1); }
+        .hover-border:hover { border-color: rgba(139, 0, 0, 1); }
+        .input-line { background: transparent; border: none; border-bottom: 1px solid rgba(211, 197, 170, 0.3); border-radius: 0; outline: none; box-shadow: none; padding: 12px 0; }
+        .input-line:focus { border-bottom-color: #8B0000; box-shadow: none; }
+        .vignette { background: radial-gradient(circle, transparent 50%, rgba(18,20,20,0.8) 100%); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary-container selection:text-on-surface">
+<!-- Top Navigation (Web) -->
+<nav class="hidden md:flex bg-neutral-950/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-red-900/20 shadow-2xl shadow-black/40 justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto transition-all duration-300 ease-in-out">
+<div class="text-2xl font-serif font-light tracking-tighter text-white dark:text-neutral-100">
+            Sim-ya
+        </div>
+<div class="flex gap-8">
+<a class="font-serif text-sm tracking-widest uppercase text-red-600 border-b border-red-600 pb-1 transition-all duration-300 ease-in-out hover:bg-white/5 active:scale-95 duration-200" href="#about">About</a>
+<a class="font-serif text-sm tracking-widest uppercase text-neutral-400 hover:text-red-500 transition-all duration-300 ease-in-out hover:bg-white/5 active:scale-95 duration-200" href="#menu">Menu</a>
+<a class="font-serif text-sm tracking-widest uppercase text-neutral-400 hover:text-red-500 transition-all duration-300 ease-in-out hover:bg-white/5 active:scale-95 duration-200" href="#experience">Experience</a>
+<a class="font-serif text-sm tracking-widest uppercase text-neutral-400 hover:text-red-500 transition-all duration-300 ease-in-out hover:bg-white/5 active:scale-95 duration-200" href="#reserve">Reserve</a>
+</div>
+<a class="text-red-700 dark:text-red-600 font-serif text-sm tracking-widest uppercase hover:text-red-500 transition-colors" href="#reserve">Book a Table</a>
+</nav>
+<!-- Bottom Navigation (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 pb-safe bg-neutral-950/90 backdrop-blur-lg z-50 rounded-t-3xl border-t border-red-900/10 shadow-[0_-10px_40px_rgba(0,0,0,0.8)]">
+<a class="flex flex-col items-center justify-center text-red-500 bg-red-950/20 rounded-full px-4 py-1 tap-highlight-transparent active:scale-90" href="#hero">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-sans text-[10px] font-medium uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 hover:text-red-400 tap-highlight-transparent active:scale-90" href="#menu">
+<span class="material-symbols-outlined mb-1">restaurant_menu</span>
+<span class="font-sans text-[10px] font-medium uppercase tracking-widest">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 hover:text-red-400 tap-highlight-transparent active:scale-90" href="#reserve">
+<span class="material-symbols-outlined mb-1">calendar_month</span>
+<span class="font-sans text-[10px] font-medium uppercase tracking-widest">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 hover:text-red-400 tap-highlight-transparent active:scale-90" href="#contact">
+<span class="material-symbols-outlined mb-1">call</span>
+<span class="font-sans text-[10px] font-medium uppercase tracking-widest">Contact</span>
+</a>
+</nav>
+<!-- Floating Actions -->
+<div class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-40 flex flex-col gap-4">
+<a aria-label="Call Now" class="w-14 h-14 bg-[#8B0000] rounded-full flex items-center justify-center text-on-surface shadow-[0_10px_30px_rgba(139,0,0,0.4)] hover:scale-105 transition-transform" href="tel:+64278885780">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">call</span>
+</a>
+<a aria-label="WhatsApp" class="w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center text-on-surface shadow-[0_10px_30px_rgba(37,211,102,0.4)] hover:scale-105 transition-transform" href="#">
+<svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.658.85 5.122 2.302 7.151L.744 23.957l4.908-1.528A11.966 11.966 0 0012.031 24c6.645 0 12.03-5.385 12.03-12.031C24.062 5.385 18.677 0 12.031 0zm.006 22.012c-2.247 0-4.385-.572-6.287-1.638l-.45-.268-3.666 1.14.981-3.576-.293-.466A10.026 10.026 0 011.996 12.03c0-5.541 4.51-10.05 10.04-10.05 5.54 0 10.05 4.51 10.05 10.05s-4.51 10.05-10.05 10.05zm5.513-7.531c-.302-.151-1.785-.881-2.062-.981-.277-.101-.478-.151-.68.151-.202.302-.781.981-.958 1.183-.176.202-.353.227-.655.076-2.001-.986-3.411-2.063-4.444-3.52-.151-.212.015-.316.166-.466.136-.136.302-.353.453-.529.151-.176.202-.302.302-.504.101-.202.05-.378-.025-.529-.076-.151-.68-1.638-.932-2.242-.243-.586-.492-.507-.68-.517-.176-.01-.378-.01-.58-.01-.202 0-.529.076-.806.378-.277.302-1.058 1.033-1.058 2.519 0 1.486 1.083 2.922 1.234 3.123.151.202 2.128 3.25 5.155 4.556 2.014.869 2.87.945 3.963.794.756-.104 2.18-.89 2.486-1.751.306-.861.306-1.597.214-1.751-.09-.155-.339-.245-.641-.397z"></path></svg>
+</a>
+</div>
+<!-- Hero Section -->
+<header class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden" id="hero">
+<div class="absolute inset-0 bg-surface">
+<img alt="Korean BBQ" class="w-full h-full object-cover opacity-60" data-alt="Dark, moody overhead shot of premium Korean BBQ meats sizzling on a grill surrounded by elegant side dishes, cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBezmsg8tsdbvRKb_F3XXTTem8MCW1FAzokHdW1p0wLRkf5hew6gHxUE3YkkzU-a-fXBa1-Lp8CHvf5e42ufkERj5cG3anvzxyj9bJVTYzxSISvN0am3ktfXQXs4P7PG7B7VKUfCOCDVS32_wrNtLWpmqqpE34qkJkNyHHmHsY2XaOaaSKtSuq2CKSSQDEVGzvemNHUBtPuOhc_V4wkuRnUHvXeLQYbYFm2w1kymFMK20d_kEQsCknS15-ENWSIEv1Yvng3hnSVd2s"/>
+<div class="absolute inset-0 vignette"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl mx-auto flex flex-col items-center gap-8 mt-20 md:mt-0">
+<h1 class="font-h1 text-h1 text-on-surface drop-shadow-lg">Authentic Korean Flavours in Auckland</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl text-center">
+                Experience premium Korean dining, BBQ, drinks, and warm hospitality at Sim-ya Korean Restaurant.
+            </p>
+<div class="flex flex-wrap justify-center gap-6 mt-4">
+<a class="px-8 py-4 bg-[#8B0000] text-on-surface font-label-caps text-label-caps tracking-widest hover:bg-secondary-container transition-colors duration-300" href="#reserve">
+                    RESERVE A TABLE
+                </a>
+<a class="px-8 py-4 bg-transparent border border-tertiary text-on-surface font-label-caps text-label-caps tracking-widest hover:bg-white/5 transition-colors duration-300" href="#menu">
+                    ORDER TAKEAWAY
+                </a>
+</div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-[120px] px-6 md:px-margin-desktop max-w-container-max mx-auto" id="about">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative h-[600px] rounded-DEFAULT overflow-hidden glass-border">
+<img alt="Restaurant Interior" class="w-full h-full object-cover" data-alt="Intimate interior of an upscale restaurant with dark charcoal walls, warm amber pendant lighting, and sleek dark wood tables" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIQcBIj0s0ySnBJyAy4H9145vjqb9Pl19yTRr2h42gbmEZ_pj0JEO6sHYmfRi7yAAFx9S2s4s2u1kqb7bSuyF7n_Lq3iN3KdyPZESwM8-HjMBRIiZa8VfQ6lUhtfLQQfV5fR036u8KL94Wc5hGCmUx9Ux2gPubsynCzhU-x1XxKtwwpJDrFQU2OS1QRb9KfvwcFKKZYuVwTLu4EMmgnXviykS_Vw2g2AAPLYM3ZWYNfILr3XnreQlQGuWoYfCIHXydPOgTChkURr8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent opacity-60"></div>
+</div>
+<div class="flex flex-col gap-8">
+<span class="font-label-caps text-label-caps text-tertiary">OUR STORY</span>
+<h2 class="font-h2 text-h2 text-on-surface">A Sanctuary of Seoul</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Sim-ya, meaning 'midnight' in Korean, evokes the intimate, sophisticated atmosphere of a high-end late-night Seoul eatery. Born from a passion for ancestral culinary traditions, we have created a sanctuary in Albany where discerning diners can experience the true depth of Korean flavors.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Whether you are seeking a vibrant family gathering around our premium BBQ tables or a quiet evening of contemporary refinement, our hospitality is designed to offer a warm, unforgettable escape from the everyday.
+                </p>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Grid -->
+<section class="py-[80px] bg-surface-container-low px-6 md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border flex flex-col items-center text-center gap-4 hover-border transition-colors duration-300 group">
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:text-[#8B0000] transition-colors">restaurant</span>
+<h3 class="font-body-lg text-body-lg text-on-surface">Authentic Cuisine</h3>
+</div>
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border flex flex-col items-center text-center gap-4 hover-border transition-colors duration-300 group">
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:text-[#8B0000] transition-colors">family_restroom</span>
+<h3 class="font-body-lg text-body-lg text-on-surface">Family Friendly</h3>
+</div>
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border flex flex-col items-center text-center gap-4 hover-border transition-colors duration-300 group">
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:text-[#8B0000] transition-colors">dark_mode</span>
+<h3 class="font-body-lg text-body-lg text-on-surface">Late Night Dining</h3>
+</div>
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border flex flex-col items-center text-center gap-4 hover-border transition-colors duration-300 group">
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:text-[#8B0000] transition-colors">local_parking</span>
+<h3 class="font-body-lg text-body-lg text-on-surface">Free Parking</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="py-[120px] px-6 md:px-margin-desktop max-w-container-max mx-auto" id="menu">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-tertiary mb-4 block">CULINARY ARTISTRY</span>
+<h2 class="font-h2 text-h2 text-on-surface">Curated Offerings</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Menu Card 1 -->
+<div class="bg-[#242424] rounded-DEFAULT overflow-hidden glass-border hover-border transition-all duration-300 hover:scale-[1.02] flex flex-col group">
+<div class="h-64 overflow-hidden">
+<img alt="Premium K-BBQ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of premium marbled Wagyu beef slices arranged perfectly on a dark ceramic plate ready for Korean BBQ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATiTsWcoMn-YlTr0qQ-cTeQNkR-yq0kcOXibnkzRWIdKQOYGDH4KIP0mB1Z0J5lO4INAMcjT1GRLCmr61UTT7fGUEzaFqsNIMIo72jK0qtNfFhKfRIFpLbYgjCkREASBdgmH0y9ij3PUQQjWIHIA6v72oPIO9KOPhTYqy_QI4RHbwvAQhS0GtIA3xDmam43FaB53zTlfoJ2mhIUHvAdbJfFP9Z2RkOItZ1bgyIU3a30xVe7c6qAa-IzrPX_YJDtdGmPpqd8ZXw2FQ"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h3 text-h3 text-on-surface">Premium K-BBQ</h3>
+<span class="font-body-lg text-body-lg text-tertiary">From $45</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                        Selection of the finest cuts, marinated in ancestral sauces, prepared table-side for the ultimate sizzle.
+                    </p>
+</div>
+</div>
+<!-- Menu Card 2 -->
+<div class="bg-[#242424] rounded-DEFAULT overflow-hidden glass-border hover-border transition-all duration-300 hover:scale-[1.02] flex flex-col group">
+<div class="h-64 overflow-hidden">
+<img alt="Signature Bibimbap" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A steaming hot stone bowl of Dolsot Bibimbap with colorful vegetables, a raw egg yolk in center, dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIlZvfTA6qNi4FwQnHlbZdUEzepPyYCtKqH6BeiHijBEprZBqa-zagbFKNH9nAoxGHasx_jyJjl1chwGuirF3GHfsRx_ejNh0lmbdZPXCCVdCoIO3RDlgIQpmq5z10JcShuTUGmKPqXIjCVfCSo0aVYXffUIlT-5Ch5CFuYxV0VGEjPQEli271EYyxoK0PZolrpnMJQyl1QCZDBmj564ALKC2fMCzjP2gBkXe0KQOqoM7U_gpsiM3x78e5pL7oRUQPviks_g5Hs6A"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h3 text-h3 text-on-surface">Signature Bibimbap</h3>
+<span class="font-body-lg text-body-lg text-tertiary">From $28</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                        Served in a sizzling hot stone bowl, featuring seasonal vegetables, premium rice, and our house gochujang.
+                    </p>
+</div>
+</div>
+<!-- Menu Card 3 -->
+<div class="bg-[#242424] rounded-DEFAULT overflow-hidden glass-border hover-border transition-all duration-300 hover:scale-[1.02] flex flex-col group">
+<div class="h-64 overflow-hidden">
+<img alt="Artisan Fried Chicken" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Crispy golden Korean fried chicken pieces coated in a glossy, dark red sweet and spicy glaze, garnished with sesame seeds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7wC1IwTo7UtLQ0Bo_c4-2gRMq4jejq-4I34lSEIeC_U6J6qO-K5B4ABjCS7Pqxc9Odm6naDKJ3qhCG6EdPi2wqA4FtKbVycRcZWagAJ8tbKoSNJ0ebJ3Nkn95_AOMpKF8ecdXG8m-vzSeRfhosNaM8y6o9LLrQgPeYxyFdB9j_WECsCHYhUIt5JIaRVNBABn3ZMYvi5RyIqpIPDAV1RJosCQDlLCeUACAifHVX_UnIRTGEvYLSvTVTn3bO6tv39IsZfJVS4CqYSE"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h3 text-h3 text-on-surface">Artisan Fried Chicken</h3>
+<span class="font-body-lg text-body-lg text-tertiary">From $32</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                        Double-fried for an exquisite crunch, brushed with our secret blend of soy, garlic, and fiery glazes.
+                    </p>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<a class="inline-block border-b border-[#8B0000] text-on-surface font-label-caps text-label-caps tracking-widest pb-2 hover:text-[#8B0000] transition-colors duration-300" href="#">
+                VIEW FULL MENU
+            </a>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-[120px] bg-surface px-6 md:px-margin-desktop" id="gallery">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-tertiary mb-4 block">VISUAL EXPERIENCE</span>
+<h2 class="font-h2 text-h2 text-on-surface">A Sanctuary of Seoul</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="h-64 md:h-80 rounded-DEFAULT overflow-hidden glass-border group">
+<img alt="Restaurant Interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHsgzK-Fa44esPLNGnPXMsr16kSkYE4H9hwYtv0widOX0xqN-YdfVkrmYfIzR7nxqIC8DeHwfLM-pxVe5X_PVzt-pUhIe2wuMzfxoYjH2TU8Egs0t_AEf5uUIcD6mQFrbXygA_h8W9BHXisAVFzcllpR1XuPQmEhGWsQpizuJVS4vLRn7Fk7L6ANN1yn4w0JCuIPExS9hRDZxg5C7YQJ4hpr82nctXN5r4phT-N31m9xMsh_CxnUqxNM8Yn3cuPYFAocMRQBlTpIg"/>
+</div>
+<div class="h-64 md:h-80 rounded-DEFAULT overflow-hidden glass-border group lg:col-span-2">
+<img alt="Korean BBQ Setup" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdptE8-V7kBDX4lEL01TsnzNdq_8ZM8vcIxzGTtLDialOCiSE-HmOdBcLIWz-bhhK-oclnks72du-dljddJH88BxnFm2SGPfmFILgoFHFI0gw1ieeB8nt0G_h97H78g-MNekJEOliOJsV485AilPK8cOA3G0K-0cN-DTFRckAn-xlM-gABuv7GxKC93x2PuAk1fUOhpfQjMLx8eCDAYC28ir0qEfkgDU2CnzsDzzFaWrQ6KsmyyuiPCjJQyPQesF1P0LOhrI3WjpU"/>
+</div>
+<div class="h-64 md:h-80 rounded-DEFAULT overflow-hidden glass-border group">
+<img alt="Plated Dish" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpvYhZQiH93zEWKJnz_TVd3zBpHsMbZajtMLhl2Ams2ZfzH2Ur78m-lj7rSBbLm0ab8f3MBIuUI2D96RuYSXInLY6JwRUQtmzimG6dmRCojqbnBGP8Hcz7OEa7pfpPNfn7rE5PeNdLB41AcZoszcuyL2t9H2Nqw_Su7pPvqOYniX5wUlOZHvEFYFcaV3FBH0wk3N6u0q5g6EB_5lxz43Rqird9-PoJP1ErbD_PkVXx5BfyLHtOvSGsm-VcdV-7VwXeJV-2bXDzUG0"/>
+</div>
+<div class="h-64 md:h-80 rounded-DEFAULT overflow-hidden glass-border group lg:col-span-2">
+<img alt="Sizzling Meat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEMGbs3L3o0bagmz_u9fP0r4pCkj5xrMJHpckZmaK-6yNg8qMFr1QmNzO_urZ8XPjehGt5l5Uv91O1HAjuDh5sCqJBVBn9ltvEZriVONjbxnzWCpe-ylKMKV_WkJguF1cSEM6pHE3hrVTjk03sCYu6KmimQjsn252Gbo6gWvayO45kH6P7FYKi4hydkTnXZCagVesa1nKDBJFdXD--hEq9dblN9815dCnYuzUzWs_OjjTbYXxkrkvwpbIOVa72Sah8dy8OaCkECqc"/>
+</div>
+<div class="h-64 md:h-80 rounded-DEFAULT overflow-hidden glass-border group">
+<img alt="Cocktails" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0Hj9vC7Ff2AjEv0lMsnDOzZpGpt-4vbqcnfxrEdgthWB63FaFgquBXnY4WyOsbFKZz8jDZ2ziaCqavkSwOA9t8JaIwdko_0-UxSSmUvL3qqQvFKJp2xWzzssA8xVu2Z7mJTcnZ3DmYubfvdR2NeN3n6cKbVri2THcwFr471ZDt4skdlwYSsBJHpH2FcI9Q1ZMjSN8TT86qbY-OoBHYbmgUAe-XpGMQJAxWT-Iwy6y9yXBPMKUPsLY-b8cjSlrPfzaIiePcodKjP4"/>
+</div>
+<div class="h-64 md:h-80 rounded-DEFAULT overflow-hidden glass-border group">
+<img alt="Side Dishes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARgpLtt4budYKv3nPDPm3nL-vjeOse7d9lfVgBEe8Qqgk1STPCjpBmTR5qOH-9IqX4xxMQk2GmuANPsXxELoNhFi22P4eU_0aevDirfbHWsTs6rIfijSfOegO82ms7nmOwlKEqcGbU6J1RTOQI7x0imrXrJ4HYta2TuJOm8-4y_cjTeQ8Fuc-C9groBuqjxg_qEoR3GeYAVYsaW3l4x0gfZQQEer0W92XXhJV5X53LMtP5qdU2K3piXLdNCA5HTIsi53Y7BEZ-QgE"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-[120px] bg-surface-container-low px-6 md:px-margin-desktop" id="experience">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-tertiary mb-4 block">GUEST STORIES</span>
+<h2 class="font-h2 text-h2 text-on-surface">Words from Our Guests</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border ambient-shadow hover-border transition-colors duration-300">
+<div class="flex gap-1 text-[#8B0000] mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 italic">
+                    "Absolutely phenomenal experience. The quality of the Wagyu beef is unmatched in Auckland, and the staff made our anniversary truly special with their attentive table-side service."
+                </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-on-surface font-h3 text-xl">S</div>
+<div>
+<h4 class="font-body-lg text-on-surface font-medium">Sarah Jenkins</h4>
+<span class="font-label-caps text-on-surface-variant text-[10px]">Local Guide</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border ambient-shadow hover-border transition-colors duration-300">
+<div class="flex gap-1 text-[#8B0000] mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 italic">
+                    "The ambiance is perfectly dark and moody, just like the upscale spots in Seoul. The signature bibimbap was bursting with flavor. A must-visit for genuine Korean cuisine."
+                </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-on-surface font-h3 text-xl">D</div>
+<div>
+<h4 class="font-body-lg text-on-surface font-medium">David Chen</h4>
+<span class="font-label-caps text-on-surface-variant text-[10px]">Food Enthusiast</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container p-8 rounded-DEFAULT glass-border ambient-shadow hover-border transition-colors duration-300">
+<div class="flex gap-1 text-[#8B0000] mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 italic">
+                    "From the moment we walked in, the hospitality was top-tier. The artisan fried chicken was perfectly crispy, and the side dishes kept coming. We'll definitely be back with friends."
+                </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-on-surface font-h3 text-xl">E</div>
+<div>
+<h4 class="font-body-lg text-on-surface font-medium">Emma Thompson</h4>
+<span class="font-label-caps text-on-surface-variant text-[10px]">Frequent Diner</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation Form -->
+<section class="py-[120px] bg-surface-container-high px-6 md:px-margin-desktop relative overflow-hidden" id="reserve">
+<div class="max-w-3xl mx-auto relative z-10">
+<div class="text-center mb-12">
+<span class="font-label-caps text-label-caps text-tertiary mb-4 block">JOIN US</span>
+<h2 class="font-h2 text-h2 text-on-surface">Reserve Your Table</h2>
+</div>
+<form class="bg-[#242424] p-8 md:p-12 rounded-DEFAULT glass-border ambient-shadow flex flex-col gap-8">
+<div class="grid md:grid-cols-2 gap-8">
+<div class="flex flex-col">
+<input class="input-line text-on-surface font-body-md placeholder-on-surface-variant/50 focus:ring-0" id="name" placeholder="Full Name" type="text"/>
+</div>
+<div class="flex flex-col">
+<input class="input-line text-on-surface font-body-md placeholder-on-surface-variant/50 focus:ring-0" id="phone" placeholder="Phone Number" type="tel"/>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="flex flex-col">
+<input class="input-line text-on-surface font-body-md placeholder-on-surface-variant/50 focus:ring-0" id="guests" min="1" placeholder="Guests" type="number"/>
+</div>
+<div class="flex flex-col">
+<input class="input-line text-on-surface font-body-md placeholder-on-surface-variant/50 focus:ring-0" id="date" style="color-scheme: dark;" type="date"/>
+</div>
+<div class="flex flex-col">
+<input class="input-line text-on-surface font-body-md placeholder-on-surface-variant/50 focus:ring-0" id="time" style="color-scheme: dark;" type="time"/>
+</div>
+</div>
+<div class="flex flex-col">
+<input class="input-line text-on-surface font-body-md placeholder-on-surface-variant/50 focus:ring-0" id="requests" placeholder="Special Requests (Optional)" type="text"/>
+</div>
+<button class="mt-4 px-8 py-4 bg-[#8B0000] text-on-surface font-label-caps text-label-caps tracking-widest hover:bg-secondary-container transition-colors duration-300 w-full md:w-auto self-center" type="submit">
+                    CONFIRM RESERVATION
+                </button>
+</form>
+</div>
+</section>
+<!-- Footer Component from JSON -->
+<footer class="bg-neutral-950 text-red-800 font-serif text-xs text-neutral-500 w-full py-16 border-t border-neutral-900 none flex flex-col md:flex-row justify-between items-center gap-8 px-12 max-w-7xl mx-auto pb-32 md:pb-16">
+<div class="text-lg font-serif text-neutral-200">
+            Sim-ya
+        </div>
+<div class="flex gap-6 flex-wrap justify-center">
+<a class="text-neutral-600 hover:text-red-700 underline transition-all" href="#">Hours</a>
+<a class="text-neutral-600 hover:text-red-700 underline transition-all" href="#">Location</a>
+<a class="text-neutral-600 hover:text-red-700 underline transition-all" href="#">Privacy</a>
+<a class="text-neutral-600 hover:text-red-700 underline transition-all" href="#">Accessibility</a>
+</div>
+<div class="text-center md:text-right">
+            © 2024 Sim-ya Korean Restaurant. Ancestral tradition, contemporary refinement.
+        </div>
+</footer>
+<!-- Accessibility Icons Overlay -->
+<div class="fixed bottom-6 left-6 z-40 hidden md:flex gap-3 bg-surface-container/50 backdrop-blur-md p-2 rounded-full glass-border">
+<span class="material-symbols-outlined text-tertiary" style="font-weight: 300;" title="Wheelchair Parking">accessible</span>
+<span class="material-symbols-outlined text-tertiary" style="font-weight: 300;" title="Accessible Entrance">door_front</span>
+<span class="material-symbols-outlined text-tertiary" style="font-weight: 300;" title="Accessible Seating">chair</span>
+<span class="material-symbols-outlined text-tertiary" style="font-weight: 300;" title="Accessible Toilet">wc</span>
+</div>
+</body></html>
